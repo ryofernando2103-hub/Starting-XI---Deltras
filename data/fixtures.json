@@ -113,8 +113,8 @@
   "jam": "19:00",
   "kandang": "persis",
   "tamu": "deltras",
-  "skor_kandang": null,
-  "skor_tamu": null,
+  "skor_kandang": 3,
+  "skor_tamu": 0,
   "stadion": "Manahan",
   "komp": "cup"
  },
