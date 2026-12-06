@@ -123,8 +123,8 @@
   "jam": "15:30",
   "kandang": "deltras",
   "tamu": "persipura",
-  "skor_kandang": null,
-  "skor_tamu": null,
+  "skor_kandang": 0,
+  "skor_tamu": 0,
   "stadion": "Gelora Delta"
  },
  {
